@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"commit-speaker/internal/cli"
+	"git-explain/internal/cli"
 )
 
 func main() {

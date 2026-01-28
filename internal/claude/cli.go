@@ -43,8 +43,8 @@ func (c *ClaudeCLI) AnalyzeHistory(gitHistory string, userQuery string) (string,
 	prompt := fmt.Sprintf("%s\n\n=== GIT HISTORY ===\n%s\n\n=== USER QUESTION ===\n%s",
 		systemPrompt, gitHistory, userQuery)
 
-	// Execute claude --print with prompt from stdin
-	cmd := exec.Command(c.cliPath, "--print")
+	// Execute claude --model sonnet --print with prompt from stdin
+	cmd := exec.Command(c.cliPath, "--model", "sonnet", "--print")
 	cmd.Stdin = strings.NewReader(prompt)
 
 	var stdout, stderr bytes.Buffer

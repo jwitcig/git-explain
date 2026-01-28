@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"os"
 
-	"commit-speaker/internal/claude"
-	"commit-speaker/internal/git"
-	"commit-speaker/internal/tts"
+	"git-explain/internal/claude"
+	"git-explain/internal/git"
+	"git-explain/internal/tts"
 
 	"github.com/spf13/cobra"
 )
@@ -14,15 +14,15 @@ import (
 var textOnly bool
 
 var rootCmd = &cobra.Command{
-	Use:   "commit-speaker [query]",
+	Use:   "git-explain [query]",
 	Short: "Analyze git commit history using Claude and speak the response",
-	Long: `commit-speaker analyzes your git commit history using Claude Code CLI
+	Long: `git-explain analyzes your git commit history using Claude Code CLI
 and speaks the response via macOS text-to-speech.
 
 Examples:
-  commit-speaker "What changed this week?"
-  commit-speaker "Summarize the latest commits"
-  commit-speaker --text-only "Describe recent work"`,
+  git-explain "What changed this week?"
+  git-explain "Summarize the latest commits"
+  git-explain --text-only "Describe recent work"`,
 	Args: cobra.ExactArgs(1),
 	RunE: run,
 }

@@ -1,4 +1,4 @@
-# commit-speaker
+# git-explain
 
 A Go CLI tool that analyzes git commit history using Claude Code CLI and speaks the response via macOS text-to-speech.
 
@@ -6,19 +6,19 @@ A Go CLI tool that analyzes git commit history using Claude Code CLI and speaks 
 
 ```bash
 # In any git repository
-commit-speaker "What changed this week?"
-commit-speaker "Summarize the latest commits"
-commit-speaker --text-only "Describe recent work"  # Print only, no speech
+git-explain "What changed this week?"
+git-explain "Summarize the latest commits"
+git-explain --text-only "Describe recent work"  # Print only, no speech
 ```
 
 ## Installation
 
-Already installed at: `~/.local/bin/commit-speaker`
+Already installed at: `~/.local/bin/git-explain`
 
 To reinstall or update:
 
 ```bash
-cd /Users/developer/Documents/Engineering/projects/commit-speaker
+cd /Users/developer/Documents/Engineering/projects/git-explain
 go install
 ```
 
@@ -44,16 +44,16 @@ go install
 
 ```bash
 # Get a summary of recent work
-commit-speaker "What have I been working on?"
+git-explain "What have I been working on?"
 
 # Understand feature development
-commit-speaker "What features were added this week?"
+git-explain "What features were added this week?"
 
 # Silent mode for piping or logging
-commit-speaker --text-only "Summarize all commits" > summary.txt
+git-explain --text-only "Summarize all commits" > summary.txt
 
 # Ask about specific changes
-commit-speaker "What bug fixes were made?"
+git-explain "What bug fixes were made?"
 ```
 
 ## Development
@@ -68,7 +68,7 @@ go test ./internal/git/...
 go test ./internal/claude/...
 
 # Build binary
-go build -o commit-speaker main.go
+go build -o git-explain main.go
 ```
 
 ## Architecture

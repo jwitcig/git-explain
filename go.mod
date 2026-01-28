@@ -1,4 +1,4 @@
-module commit-speaker
+module git-explain
 
 go 1.23
 
